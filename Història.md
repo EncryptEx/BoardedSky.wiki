@@ -3,6 +3,12 @@ Durant l'estiu, vaig estar programant un videojoc per [Neuroscape](https://neuro
 
 Durant les primeres sessions, en Roger m'explicava les bases del Unity i repassàvem conceptes de programació, compartíem dubtes i m'ajudava en la creació de l’esquema del videojoc. 
 
+Les eines més útils durant aquest projecte han sigut:
+- [Trello](https://trello.com/)
+- [GitHub](https://github.com/)
+- [Zoom](https://zoom.com/)
+Apart de [Unity](https://unity.com/), és clar. 
+
 Ens vam inspirar amb alguns jocs retro com pot ser:
 - [Atari Breakout](https://en.wikipedia.org/wiki/Breakout_(video_game))
 <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAMUv8KvVt08%2Fmaxresdefault.jpg&f=1&nofb=1" width="40%">
