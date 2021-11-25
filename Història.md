@@ -1,5 +1,5 @@
 # Voluntariat a Neuroscape
-Durant l'estiu, vaig estar programant un videojoc per [Neuroscape](https://neuroscape.ucsf.edu/), amb l'ajuda de'n [Roger](https://neuroscape.ucsf.edu/profile/roger-anguera/), el director del departament d'Interactive Media al departament de tecnologia del laboratori. 
+Durant l'estiu, vaig estar programant un videojoc per [Neuroscape](https://neuroscape.ucsf.edu/), amb l'ajuda de en [Roger](https://neuroscape.ucsf.edu/profile/roger-anguera/), el director del departament d'Interactive Media al departament de tecnologia del laboratori. 
 
 Durant les primeres sessions, en Roger m'explicava les bases del Unity i repassàvem conceptes de programació, compartíem dubtes i m'ajudava en la creació de l’esquema del videojoc. 
 
@@ -8,7 +8,7 @@ Les eines més útils durant aquest projecte han sigut:
 - [GitHub](https://github.com/)
 - [Zoom](https://zoom.com/)
 
-Apart de [Unity](https://unity.com/), és clar. 
+A part de [Unity](https://unity.com/), és clar. 
 
 Ens vam inspirar amb alguns jocs retro com pot ser:
 - [Atari Breakout](https://en.wikipedia.org/wiki/Breakout_(video_game))
@@ -38,7 +38,7 @@ Una altra millora va ser afegir un marcador per comptar els punts, juntament amb
 
 <img src="https://i.imgur.com/KSNBaKL.png" width="40%">
 
-Després vaig decidir dissenyar i programar una pantalla inicial per al joc, però com no sabia quin nom li posaria, vaig decidir deixar-ho per al final. Tanmateix, vaig crear un triangle amb una pilota que idílcament hauria d'haver rebotat infinitament, cosa que no va ser i, per tant, vaig decidir canviar completament l'animació física. 
+Després vaig decidir dissenyar i programar una pantalla inicial per al joc, però com no sabia quin nom li posaria, vaig decidir deixar-ho per al final. Tanmateix, vaig crear un triangle amb una pilota que idíl·licament hauria d'haver rebotat infinitament, cosa que no va ser i, per tant, vaig decidir canviar completament l'animació física. 
 
 <img src="https://i.imgur.com/SEFVoln.png" width="40%">
 
@@ -62,7 +62,7 @@ Com a altra millora important, cal destacar les vides en format gràfic i la tra
 
 <img src="https://i.imgur.com/C1Knzss.png" width="20%">
 
-Més tard, vaig decidir afegir la funció per poder reiniciar el joc un cop la partida s'acabava juntament amb un top 5 de les millors puntuacions de tots els temps. Aquest sistema de Top 5 el vaig programar amb PHP creant una ruta accessible, una contrasenya (similar a una API privada) per tal de fer INSERT (insertar) o SELECT (seleccionar) (llenguatge SQL) elements de la base de dades. 
+Més tard, vaig decidir afegir la funció per poder reiniciar el joc un cop la partida s'acabava juntament amb un top 5 de les millors puntuacions de tots els temps. Aquest sistema de Top 5 el vaig programar amb PHP creant una ruta accessible, una contrasenya (similar a una API privada) per tal de fer INSERT (inserir) o SELECT (seleccionar) (llenguatge SQL) elements de la base de dades. 
 
 <img src="https://i.imgur.com/nWiWydq.png" width="40%">
 
