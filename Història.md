@@ -16,17 +16,27 @@ Ens vam inspirar amb alguns jocs retro com pot ser:
 <img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F2.bp.blogspot.com%2F-zz8jemH2Qks%2FULeVoe6_p-I%2FAAAAAAAAAGE%2FScFyprVIG2A%2Fs1600%2FPong-game.jpg&f=1&nofb=1" width="40%">
 
 Aleshores, després de decidir que faria una remasterització de l'Atari Breakout, vaig començar el projecte de Unity i programant les físiques principals del joc. Amb una perspectiva 3D. El jugador colors, llums i una pilota que rebotava contra les parets. 
-![]()
+![](https://i.imgur.com/0iWBZY3.png)
+<img src="https://i.imgur.com/TPP9zPg.png
 A continuació vaig decidir afegir-li més interactivitat fent possible la detecció dels controls del jugador per tal de controlar el videojoc. A més, vaig crear els blocs o maons a destruir amb un script de generació similar a una graella utilitzant coordenades cartesianes. 
-![]()
+<img src="
+<img src="
+<img src="
 Una altra millora va ser afegir un marcador per comptar els punts, juntament amb un cronòmetre de partida. També es va afegir la pantalla final (Game Over) amb una animació per part dels maons i la gravetat. 
-![]()
+<img src="
+<img src="
+<img src="
 Després vaig decidir dissenyar i programar una pantalla inicial per al joc, però com no sabia quin nom li posaria, vaig decidir deixar-ho per al final. Tanmateix, vaig crear un triangle amb una pilota que idílcament hauria d'haver rebotat infinitament, cosa que no va ser i, per tant, vaig decidir canviar completament l'animació física. 
-![]()
+<img src="
+<img src="
+<img src="
 A part de tot això, mitjançant l'eina [Bosca Cecoil](https://boscacecoil.net) vaig crear una melodia retro. A més, vaig millorar la interfície d'usuari (partida) i vaig canviar l'animació de la introducció del joc, que, com havia dit abans, no funcionava l'anterior. 
-![]()
+<img src="
+<img src="
+<img src="
 En aquest punt del projecte vaig posar-me a treballar amb els menús de joc, opcions, sliders (barres de volum, dificultat)... Amb un fons animat, és clar!
-![]()
+<img src="
+<img src="
 Com a altra millora important, cal destacar les vides en format gràfic i la traça visual (com si tingués cua o si fos un cometa) de la pilota que el jugador interactua. Es va afegir un sistema de recompenses per a donar continuïtat al joc a l’hora d'aconseguir l'objectiu principal: destruir tots els maons de la pantalla. Si s'aconseguia, n'apareixien de nous i guanyaves una vida extra. 
 ![]()
 Més tard, vaig decidir afegir la funció per poder reiniciar el joc un cop la partida s'acabava juntament amb un top 5 de les millors puntuacions de tots els temps. Aquest sistema de Top 5 el vaig programar amb PHP creant una ruta accessible, una contrasenya (similar a una API privada) per tal de fer INSERT (insertar) o SELECT (seleccionar) (llenguatge SQL) elements de la base de dades. 
