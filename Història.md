@@ -7,6 +7,7 @@ Les eines més útils durant aquest projecte han sigut:
 - [Trello](https://trello.com/)
 - [GitHub](https://github.com/)
 - [Zoom](https://zoom.com/)
+
 Apart de [Unity](https://unity.com/), és clar. 
 
 Ens vam inspirar amb alguns jocs retro com pot ser:
