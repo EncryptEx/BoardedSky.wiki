@@ -53,7 +53,7 @@ Com a altra millora important, cal destacar les vides en format gràfic i la tra
 
 <img src="https://i.imgur.com/4nwmwlR.png" width="40%">
 
-<img src="https://i.imgur.com/C1Knzss.png" width="40%">
+<img src="https://i.imgur.com/C1Knzss.png" width="20%">
 
 Més tard, vaig decidir afegir la funció per poder reiniciar el joc un cop la partida s'acabava juntament amb un top 5 de les millors puntuacions de tots els temps. Aquest sistema de Top 5 el vaig programar amb PHP creant una ruta accessible, una contrasenya (similar a una API privada) per tal de fer INSERT (insertar) o SELECT (seleccionar) (llenguatge SQL) elements de la base de dades. 
 
