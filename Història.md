@@ -115,8 +115,6 @@ Per acabar i poder fer el joc més fàcil d'entendre, vaig preparar un tutorial 
 <br><br>
 
 
-Vull agrair-li a en Roger d'haver pogut gaudir d'una experiència tan útil, divertida i sobretot, única, així com la meva escola i el professorat que ha fet la part logística per dur-ho a terme: [Sant Andreu de Natzaret](https://standreu.org) i [FabLab Badalona](https://bdnlab.org/fablab/). 
+Vull agrair-li a en Roger d'haver pogut gaudir d'una experiència tan útil, divertida i sobretot, única, així com la meva escola i el professorat que ha fet la part logística per dur-ho a terme: [Sant Andreu de Natzaret](https://standreu.org) i [FabLab Barcelona](https://bdnlab.org/fablab/). 
 
 Podeu descarregar el videojoc en aquest enllaç (Windows, descomprimir i executar): [Clic aquí](https://github.com/EncryptEx/BoardedSky/releases/download/v.1.0/BoardedSky.1.0.Binary.Executable.zip)
-
-També el podeu gaudir en versió en línia (per a qualsevol ordinador): [Clic Aquí](https://unity.encryptex.me/) (triga una mica a carregar)
