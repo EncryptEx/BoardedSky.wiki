@@ -100,3 +100,21 @@ As a decorative touch, I invented a system to do a Fade-In and a Fade-Out (trans
 <img src="https://i.imgur.com/2qtSKtZ.png" width="40%">
 
 <img src="https://i.imgur.com/1LT0fP5.png" width="40%">
+<br>
+<br>
+<br>
+
+To finish and to make the game easier to understand, I prepared an interactive tutorial to teach the player the basic controls, mechanics, as well as PowerUPs and turbo (nitro)
+
+<img src="https://i.imgur.com/TohL6nK.png" width="40%">
+
+<img src="https://i.imgur.com/9h0pKpE.png" width="40%">
+
+<img src="https://i.imgur.com/Yf4xxoJ.png" width="40%">
+<br>
+<br><br>
+
+
+I want to thank Roger for having been able to enjoy such a useful, fun and above all, unique experience, as well as my school and the teachers who have done the logistical part to make it happen: [Sant Andreu de Nazareth](https://standreu.org) and [FabLab Barcelona](https://bdnlab.org/fablab/).
+
+You can download the video game from this link (Windows, unzip and run): [Click here](https://github.com/EncryptEx/BoardedSky/releases/download/v.1.1/BoardedSky.1.1.Binary.Executable.zip)
