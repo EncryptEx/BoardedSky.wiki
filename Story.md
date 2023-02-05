@@ -12,15 +12,15 @@ Apart from [Unity](https://unity.com/), of course.
 
 We were inspired by some retro games such as:
 - [Atari Breakout](https://en.wikipedia.org/wiki/Breakout_(video_game))
-<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAMUv8KvVt08%2Fmaxresdefault.jpg&f=1&nofb=1" width="40 %">
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAMUv8KvVt08%2Fmaxresdefault.jpg&f=1&nofb=1" width="40%">
 
 - [Bubble Break](https://en.wikipedia.org/wiki/Bubble_Shooter)
 
-<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Falt-til-windows.dk%2Fwp-content%2Fuploads%2F2020%2F03%2FBubble-Shooter. jpg&f=1&nofb=1" width="40%">
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Falt-til-windows.dk%2Fwp-content%2Fuploads%2F2020%2F03%2FBubble-Shooter.jpg&f=1&nofb=1" width="40%">
 
 - [Pong](https://en.wikipedia.org/wiki/Pong)
 
-<img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F2.bp.blogspot.com%2F-zz8jemH2Qks%2FULeVoe6_p-I%2FAAAAAAAAAGE%2FScFyprVIG2A%2Fs1600% 2FPong-game.jpg&f=1&nofb=1" width="40%">
+<img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F2.bp.blogspot.com%2F-zz8jemH2Qks%2FULeVoe6_p-I%2FAAAAAAAAAGE%2FScFyprVIG2A%2Fs1600%2FPong-game.jpg&f=1&nofb=1" width="40%">
 <br>
 <br>
 <br>
@@ -99,4 +99,4 @@ As a decorative touch, I invented a system to do a Fade-In and a Fade-Out (trans
 
 <img src="https://i.imgur.com/2qtSKtZ.png" width="40%">
 
-<img src="https://i.imgur.com/1LT0fP5.png" w
+<img src="https://i.imgur.com/1LT0fP5.png" width="40%">
